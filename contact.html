@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Pizza House</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="./static1/bootstrap.min.css" />
+    <style>
+      .navbar {
+        background: #ff3c00;
+      }
+      .navbar a {
+        color: #fff !important;
+      }
+      .about-section img {
+        border-radius: 15px;
+      }
+      .contact-section {
+        padding: 60px 0;
+      }
+      .contact-section form {
+        background: #f8f9fa;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .info-box {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .footer-top {
+        background: #111;
+        color: #fff;
+        padding: 3.5rem;
+        border-radius: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3">
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+          ><i class="fa-solid fa-pizza-slice fa-lg" style="color: #fff"></i
+          ><span class="brand">Pizza House</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section 1: Who We Are -->
+    <section class="about-section container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="./image1/m.avif" class="img-fluid" alt="Pizza House" />
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold">Who We Are</h2>
+          <p>
+            Pizza House started its journey in 2010 with a small store and a big
+            dream – to bring authentic Italian pizza flavors to Pakistan. Today,
+            we serve thousands of happy customers daily with love and passion
+            baked into every slice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Contact Info -->
+    <section class="contact-section container">
+      <h2 class="fw-bold mb-4 text-center">Contact Information</h2>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="info-box">
+            <i class="fa fa-map-marker-alt fa-2x mb-3 text-danger"></i>
+            <h5>Address</h5>
+            <p>123 Pizza Street, Karachi, Pakistan</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-box">
+            <i class="fa fa-phone fa-2x mb-3 text-success"></i>
+            <h5>Phone</h5>
+            <p>+92 300 1234567</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-box">
+            <i class="fa fa-envelope fa-2x mb-3 text-primary"></i>
+            <h5>Email</h5>
+            <p>support@pizzahouse.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Contact Form -->
+    <section class="contact-section bg-light">
+      <div class="container">
+        <h2 class="fw-bold mb-4 text-center">Send Us a Message</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form id="contact-form">
+              <div class="mb-3">
+                <label for="name" class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  id="from_name"
+                  name="from_name"
+                  class="form-control"
+                  placeholder="Enter Name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Your Email</label>
+                <input
+                  type="email"
+                  id="user_email"
+                  name="user_email"
+                  class="form-control"
+                  placeholder="Enter Email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Number</label>
+                <input
+                  type="number"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="Enter Number"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Enter Message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Map -->
+    <section class="contact-section container">
+      <h2 class="fw-bold text-center mb-4">Find Us on Map</h2>
+      <div class="ratio ratio-16x9">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28934.90428657358!2d67.0240595!3d24.8607344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e4d3c47c5b5%3A0x83a5b37b1743c18d!2sKarachi!5e0!3m2!1sen!2s!4v1631099477321!5m2!1sen!2s"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Footer Top Section -->
+    <footer class="py-5">
+      <div class="container footer-top">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>Pizza House</h5>
+            <p class="small text-light">
+              Fresh pizza made daily. Order online or visit us.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h6>Opening Hours</h6>
+            <p class="small text-light mb-0">Mon-Sun: 11:00 - 23:00</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Contact</h6>
+            <p class="small text-light">
+              Phone: +1 234 567 890<br />Email: orders@pizzahouse.example
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-3 small">
+        © 2025 Pizza House - All House Reserved
+      </div>
+    </footer>
+    <script>
+      (function () {
+        emailjs.init('jqy8lMA_-IrHi1v9u');
+      })();
+
+      document
+        .getElementById('contact-form')
+        .addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          emailjs.sendForm('service_87r1i8m', 'template_xx6a79l', this).then(
+            () => {
+              alert('Message sent successfully!');
+            },
+            (error) => {
+              alert('Failed to send message. Please try again.');
+              console.log(error);
+            }
+          );
+        });
+    </script>
+
+    <!-- Script -->
+    <script src="./static1/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

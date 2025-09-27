@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Pizza House</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="./static1/bootstrap.min.css" />
+    <style>
+      .navbar {
+        background: #ff3c00;
+      }
+      .navbar a {
+        color: #fff !important;
+      }
+      .about-section {
+        padding: 60px 0;
+      }
+      .about-section img {
+        border-radius: 15px;
+      }
+      .team-member {
+        text-align: center;
+      }
+      .team-member img {
+        width: 100px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+      }
+      .footer-top {
+        background: #111;
+        color: #fff;
+        padding: 3.5rem;
+        border-radius: 12px;
+      }
+      @media (max-width: 480px) {
+        #team {
+          display: grid;
+          grid-template-columns: auto auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3">
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+          ><i class="fa-solid fa-pizza-slice fa-lg" style="color: #fff"></i
+          ><span class="brand">Pizza House</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section 1: Who We Are -->
+    <section class="about-section container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="./image1/m.avif" class="img-fluid" alt="Pizza House" />
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold">Who We Are</h2>
+          <p>
+            Pizza House started its journey in 2010 with a small store and a big
+            dream – to bring authentic Italian pizza flavors to Pakistan. Today,
+            we serve thousands of happy customers daily with love and passion
+            baked into every slice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Our Mission -->
+    <section class="about-section bg-light">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-3">Our Mission</h2>
+        <p class="lead w-75 mx-auto">
+          To deliver happiness in every bite by using only the freshest
+          ingredients, maintaining quality, and ensuring quick service. We
+          believe pizza is not just food, it’s an experience to be shared with
+          family and friends.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Team -->
+    <section class="about-section container">
+      <h2 class="fw-bold text-center mb-4">Meet Our Team</h2>
+      <div class="row g-4 justify-content-center" id="team">
+        <div class="col-md-4 team-member">
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Chef 1"
+          />
+          <h5>Ali Khan</h5>
+          <p>Head Chef</p>
+        </div>
+        <div class="col-md-4 team-member">
+          <img
+            src="https://randomuser.me/api/portraits/women/45.jpg"
+            alt="Chef 2"
+          />
+          <h5>Sara Ahmed</h5>
+          <p>Pizza Specialist</p>
+        </div>
+        <div class="col-md-4 team-member">
+          <img
+            src="https://randomuser.me/api/portraits/men/60.jpg"
+            alt="Chef 3"
+          />
+          <h5>John Smith</h5>
+          <p>Quality Manager</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Top Section -->
+    <footer class="py-5">
+      <div class="container footer-top">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>Pizza House</h5>
+            <p class="small text-light">
+              Fresh pizza made daily. Order online or visit us.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h6>Opening Hours</h6>
+            <p class="small text-light mb-0">Mon-Sun: 11:00 - 23:00</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Contact</h6>
+            <p class="small text-light">
+              Phone: +1 234 567 890<br />Email: orders@pizzahouse.example
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-3 small">
+        © 2025 Pizza House - All House Reserved
+      </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="./static1/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
